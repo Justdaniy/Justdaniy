@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm Dhanish Paloor</h1>
 <h3 align="center">A passionate Full Stack Developer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=justdaniy&label=Profile%20views&color=0e75b6&style=flat" alt="justdaniy" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=justdaniy" alt="justdaniy" /></a> </p>
 
 - 🌱 I’m currently learning **Automation Testing using Selenium**
 
@@ -22,6 +20,5 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=justdaniy&show_icons=true&locale=en&layout=compact" alt="justdaniy" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=justdaniy&show_icons=true&locale=en" alt="justdaniy" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=justdaniy&" alt="justdaniy" /></p>
+
